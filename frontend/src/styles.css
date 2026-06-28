@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0040df;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #2d5bff;
+  --color-on-primary-container: #efefff;
+  --color-primary-fixed: #dde1ff;
+  --color-primary-fixed-dim: #b8c3ff;
+  --color-on-primary-fixed: #001355;
+  --color-on-primary-fixed-variant: #0035bd;
+  --color-secondary: #6b38d4;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #8455ef;
+  --color-on-secondary-container: #fffbff;
+  --color-secondary-fixed: #e9ddff;
+  --color-secondary-fixed-dim: #d0bcff;
+  --color-on-secondary-fixed: #23005c;
+  --color-on-secondary-fixed-variant: #5516be;
+  --color-surface: #f8f9ff;
+  --color-surface-dim: #cbdbf5;
+  --color-surface-bright: #f8f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eff4ff;
+  --color-surface-container: #e5eeff;
+  --color-surface-container-high: #dce9ff;
+  --color-surface-container-highest: #d3e4fe;
+  --color-on-surface: #0b1c30;
+  --color-on-surface-variant: #434656;
+  --color-inverse-surface: #213145;
+  --color-inverse-on-surface: #eaf1ff;
+  --color-inverse-primary: #b8c3ff;
+  --color-surface-tint: #104af0;
+  --color-outline: #747688;
+  --color-outline-variant: #c4c5d9;
+  --color-background: #f8f9ff;
+  --color-on-background: #0b1c30;
+  --color-surface-variant: #d3e4fe;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-tertiary: #005a82;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #0074a6;
+  --color-on-tertiary-container: #e4f2ff;
+  --color-tertiary-fixed: #c9e6ff;
+  --color-tertiary-fixed-dim: #89ceff;
+  --color-on-tertiary-fixed: #001e2f;
+  --color-on-tertiary-fixed-variant: #004c6e;
+}
+
+[data-theme="dark"] {
+  --color-primary: #b8c3ff;
+  --color-on-primary: #002087;
+  --color-primary-container: #0035bd;
+  --color-on-primary-container: #dde1ff;
+  --color-primary-fixed: #dde1ff;
+  --color-primary-fixed-dim: #b8c3ff;
+  --color-on-primary-fixed: #001355;
+  --color-on-primary-fixed-variant: #0035bd;
+  --color-secondary: #d0bcff;
+  --color-on-secondary: #3b009f;
+  --color-secondary-container: #5516be;
+  --color-on-secondary-container: #e9ddff;
+  --color-secondary-fixed: #e9ddff;
+  --color-secondary-fixed-dim: #d0bcff;
+  --color-on-secondary-fixed: #23005c;
+  --color-on-secondary-fixed-variant: #5516be;
+  --color-surface: #131b28;
+  --color-surface-dim: #131b28;
+  --color-surface-bright: #393f4d;
+  --color-surface-container-lowest: #0d1622;
+  --color-surface-container-low: #1b2331;
+  --color-surface-container: #1f2736;
+  --color-surface-container-high: #2a3241;
+  --color-surface-container-highest: #353d4c;
+  --color-on-surface: #e2e2f0;
+  --color-on-surface-variant: #c4c5d9;
+  --color-inverse-surface: #e2e2f0;
+  --color-inverse-on-surface: #213145;
+  --color-inverse-primary: #0040df;
+  --color-surface-tint: #b8c3ff;
+  --color-outline: #8e8fa2;
+  --color-outline-variant: #434656;
+  --color-background: #131b28;
+  --color-on-background: #e2e2f0;
+  --color-surface-variant: #353d4c;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-tertiary: #89ceff;
+  --color-on-tertiary: #003454;
+  --color-tertiary-container: #004c6e;
+  --color-on-tertiary-container: #c9e6ff;
+  --color-tertiary-fixed: #c9e6ff;
+  --color-tertiary-fixed-dim: #89ceff;
+  --color-on-tertiary-fixed: #001e2f;
+  --color-on-tertiary-fixed-variant: #004c6e;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* ── Easing curves ── */
+.ease-out-quart { transition-timing-function: cubic-bezier(0.25, 1, 0.5, 1); }
+.ease-out-quint { transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+.ease-out-expo  { transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+
+/* ── Button press (click feedback) ── */
+.btn-press:active {
+  transform: scale(0.96);
+}
+
+/* ── Card fade-in entrance ── */
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-card-in {
+  animation: card-in 0.35s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* ── Toast slide-up ── */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-toast-in {
+  animation: toast-in 0.3s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* ── Fade-in ── */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fade-in 0.25s ease both;
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

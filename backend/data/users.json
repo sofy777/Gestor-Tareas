@@ -1,0 +1,58 @@
+[
+  {
+    "id": "user-1",
+    "email": "alice@test.com",
+    "name": "Alice",
+    "provider": "local",
+    "providerId": "alice@test.com",
+    "password": "ef92b778bafe771e89245b89ecbc6b6c91f0bcb4e0a0d3e2f2a7a5e2d7b5f8c3",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "user-2",
+    "email": "bob@test.com",
+    "name": "Bob",
+    "provider": "local",
+    "providerId": "bob@test.com",
+    "password": "ef92b778bafe771e89245b89ecbc6b6c91f0bcb4e0a0d3e2f2a7a5e2d7b5f8c3",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "provider": "local",
+    "providerId": "charlie@test.com",
+    "email": "charlie@test.com",
+    "name": "Charlie",
+    "password": "0f4b258683a3a61038f955720a245894f3ef5462f5045b22735f5faf1594053d",
+    "id": "00000000-0000-4000-8000-000000000000",
+    "createdAt": "2026-06-27T18:43:53.763Z",
+    "updatedAt": "2026-06-27T18:43:53.848Z",
+    "passwordResetToken": "8658356c049eb16543828d15c997c2a93c63056fb257041a60b354d9de01eb2d"
+  },
+  {
+    "provider": "dev",
+    "providerId": "dev-dev.user",
+    "email": "dev.user@dev.local",
+    "name": "Dev User",
+    "id": "00000000-0000-4000-8000-000000000001",
+    "createdAt": "2026-06-27T18:43:53.813Z",
+    "updatedAt": "2026-06-27T18:43:53.813Z"
+  },
+  {
+    "provider": "dev",
+    "providerId": "dev-second.user",
+    "email": "second.user@dev.local",
+    "name": "Second User",
+    "id": "00000000-0000-4000-8000-000000000002",
+    "createdAt": "2026-06-27T18:43:53.873Z",
+    "updatedAt": "2026-06-27T18:43:53.873Z"
+  },
+  {
+    "provider": "dev",
+    "providerId": "dev-projuser",
+    "email": "projuser@dev.local",
+    "name": "ProjUser",
+    "id": "00000000-0000-4000-8000-000000000004",
+    "createdAt": "2026-06-27T18:43:53.998Z",
+    "updatedAt": "2026-06-27T18:43:53.998Z"
+  }
+]
